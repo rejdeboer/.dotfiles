@@ -1,0 +1,13 @@
+return {
+    cachylgreen = "rgba(82dcccff)",
+    cachymgreen = "rgba(00aa84ff)",
+    cachydgreen = "rgba(007d6fff)",
+    cachylblue = "rgba(01ccffff)",
+    cachymblue = "rgba(182545ff)",
+    cachydblue = "rgba(111826ff)",
+    cachywhite = "rgba(ffffffff)",
+    cachygrey = "rgba(ddddddff)",
+    cachygray = "rgba(798bb2ff)",
+    tokyogray = { colors = { "rgb(89b4fa)", "rgb(94e2d5)" }, angle = 45 },
+    tokyodarkgray = "rgba(495068aa)",
+}
